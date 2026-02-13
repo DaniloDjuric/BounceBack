@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="BallResource" load_steps=5 format=3 uid="uid://du5a45m7eofwa"]
+
+[ext_resource type="PackedScene" uid="uid://dpn6l6j0ymiro" path="res://Scenes/HitEffects/value_add.tscn" id="1_0gmg7"]
+[ext_resource type="AudioStream" uid="uid://c87346e2lf0sw" path="res://Ball Bounce SFX.wav" id="1_l8v1i"]
+[ext_resource type="Texture2D" uid="uid://ct350e0p15uni" path="res://Sprites/ball.png" id="2_0gmg7"]
+[ext_resource type="Script" uid="uid://m5q75p6fgyeo" path="res://Resources/Definition Scripts/ball_resource.gd" id="3_l8v1i"]
+
+[resource]
+script = ExtResource("3_l8v1i")
+name = "Basic Ball"
+description = "Basic Ball"
+rarity = 0
+texture = ExtResource("2_0gmg7")
+hit_audio = ExtResource("1_l8v1i")
+on_hit_effects = Array[PackedScene]([ExtResource("1_0gmg7")])
+extra_components = Array[PackedScene]([])
+modulate = Color(0.762404, 0.762404, 0.762404, 1)
+min_speed = 600
+max_speed = 100000
+value = 1
+price = 2
+gravity_modifier = 0.0
+scale = 1.0
+metadata/_custom_type_script = "uid://m5q75p6fgyeo"

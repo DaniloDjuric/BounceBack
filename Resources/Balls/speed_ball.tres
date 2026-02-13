@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="BallResource" load_steps=5 format=3 uid="uid://3molb75dmtds"]
+
+[ext_resource type="PackedScene" uid="uid://dpn6l6j0ymiro" path="res://Scenes/HitEffects/value_add.tscn" id="1_e4r7k"]
+[ext_resource type="AudioStream" uid="uid://c87346e2lf0sw" path="res://Ball Bounce SFX.wav" id="1_pccu5"]
+[ext_resource type="Texture2D" uid="uid://ct350e0p15uni" path="res://Sprites/ball.png" id="3_pccu5"]
+[ext_resource type="Script" uid="uid://m5q75p6fgyeo" path="res://Resources/Definition Scripts/ball_resource.gd" id="4_jw28x"]
+
+[resource]
+script = ExtResource("4_jw28x")
+name = "Speed Ball"
+description = "Normal ball, but much faster"
+rarity = 2
+texture = ExtResource("3_pccu5")
+hit_audio = ExtResource("1_pccu5")
+on_hit_effects = Array[PackedScene]([ExtResource("1_e4r7k")])
+extra_components = Array[PackedScene]([])
+modulate = Color(0.578872, 0.593052, 0.862314, 1)
+min_speed = 1500
+max_speed = 2000
+value = 1
+price = 4
+gravity_modifier = 0.0
+scale = 1.0
+metadata/_custom_type_script = "uid://m5q75p6fgyeo"

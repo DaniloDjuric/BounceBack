@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://bcejok3guy4a8"]
+
+[ext_resource type="Script" uid="uid://6eeqml24omak" path="res://Scripts/platform_three_unique.gd" id="1_orlna"]
+[ext_resource type="Texture2D" uid="uid://n0brmsbtqo07" path="res://Sprites/icon.svg" id="2_uy8tw"]
+
+[node name="Platform Three Unique" type="Node"]
+script = ExtResource("1_orlna")
+icon = ExtResource("2_uy8tw")

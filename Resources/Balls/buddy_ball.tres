@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="BallResource" load_steps=5 format=3 uid="uid://cf2j5yy4p7cbw"]
+
+[ext_resource type="AudioStream" uid="uid://c87346e2lf0sw" path="res://Ball Bounce SFX.wav" id="1_8ml72"]
+[ext_resource type="PackedScene" uid="uid://c3v8vweshtwkk" path="res://Scenes/HitEffects/ball_hitter.tscn" id="2_qdpav"]
+[ext_resource type="Script" uid="uid://m5q75p6fgyeo" path="res://Resources/Definition Scripts/ball_resource.gd" id="3_1kbw4"]
+[ext_resource type="Texture2D" uid="uid://ct350e0p15uni" path="res://Sprites/ball.png" id="4_rcg55"]
+
+[resource]
+script = ExtResource("3_1kbw4")
+name = "Buddy Ball"
+description = "Scores when hitting other balls"
+rarity = 0
+texture = ExtResource("4_rcg55")
+hit_audio = ExtResource("1_8ml72")
+on_hit_effects = Array[PackedScene]([ExtResource("2_qdpav")])
+extra_components = Array[PackedScene]([])
+modulate = Color(0.680784, 0.354536, 0.505671, 1)
+min_speed = 600
+max_speed = 100000
+value = 1
+price = 2
+gravity_modifier = 0.0
+scale = 1.0
+metadata/_custom_type_script = "uid://m5q75p6fgyeo"

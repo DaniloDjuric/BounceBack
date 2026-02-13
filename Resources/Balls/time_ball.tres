@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="BallResource" load_steps=5 format=3 uid="uid://cvb68ejguqh0u"]
+
+[ext_resource type="AudioStream" uid="uid://c87346e2lf0sw" path="res://Ball Bounce SFX.wav" id="1_08it0"]
+[ext_resource type="Script" uid="uid://m5q75p6fgyeo" path="res://Resources/Definition Scripts/ball_resource.gd" id="3_4vj3s"]
+[ext_resource type="PackedScene" uid="uid://bbqpu3tdnmodt" path="res://Scenes/HitEffects/time_add.tscn" id="3_pfsqv"]
+[ext_resource type="Texture2D" uid="uid://ct350e0p15uni" path="res://Sprites/ball.png" id="4_gb27t"]
+
+[resource]
+script = ExtResource("3_4vj3s")
+name = "Time Ball"
+description = "+0.X seconds on wall hit \\ -0.X seconds on ball hit "
+rarity = 1
+texture = ExtResource("4_gb27t")
+hit_audio = ExtResource("1_08it0")
+on_hit_effects = Array[PackedScene]([ExtResource("3_pfsqv")])
+extra_components = Array[PackedScene]([])
+modulate = Color(1.93576e-06, 0.169361, 0.0186612, 1)
+min_speed = 300
+max_speed = 700
+value = 1
+price = 2
+gravity_modifier = 0.0
+scale = 1.0
+metadata/_custom_type_script = "uid://m5q75p6fgyeo"

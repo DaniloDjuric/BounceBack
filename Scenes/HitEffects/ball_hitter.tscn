@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://c3v8vweshtwkk"]
+
+[ext_resource type="Script" uid="uid://co1hrjwtmyx7j" path="res://Scripts/Hit Effects/ball_hitter.gd" id="1_wg3ff"]
+
+[node name="BallHitter" type="Node"]
+script = ExtResource("1_wg3ff")
+metadata/_custom_type_script = "uid://dld5wml8y6fcw"

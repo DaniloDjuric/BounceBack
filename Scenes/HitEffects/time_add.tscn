@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bbqpu3tdnmodt"]
+
+[ext_resource type="Script" uid="uid://dqdwrf4n48syc" path="res://Scripts/Hit Effects/time_add.gd" id="1_vr4j6"]
+
+[node name="Time Add" type="Node"]
+script = ExtResource("1_vr4j6")

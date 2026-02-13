@@ -1,0 +1,114 @@
+[gd_scene load_steps=10 format=3 uid="uid://7skp6uaf4hnf"]
+
+[ext_resource type="Script" uid="uid://csr33wiodd8i" path="res://Scripts/ball.gd" id="1_41u45"]
+[ext_resource type="Resource" uid="uid://dhkeqpo142577" path="res://Resources/Balls/money_ball.tres" id="2_cotps"]
+[ext_resource type="Texture2D" uid="uid://d2ys7hughkybo" path="res://Sprites/Ball Sprites/Base-Ball.svg" id="3_cotps"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ovqem"]
+friction = 0.0
+bounce = 1.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_41u45"]
+radius = 22.0227
+
+[sub_resource type="Animation" id="Animation_376qj"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_ij5cq"]
+resource_name = "ball_pop"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visuals/Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0200443, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.05, 0.05), Vector2(0.06, 0.06), Vector2(1e-05, 1e-05)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CPUParticles2D:emitting")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [],
+"method": &"activate"
+}, {
+"args": [],
+"method": &"deactivate"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yk4cr"]
+_data = {
+&"RESET": SubResource("Animation_376qj"),
+&"ball_pop": SubResource("Animation_ij5cq")
+}
+
+[sub_resource type="Curve" id="Curve_ij5cq"]
+_data = [Vector2(0.375, 1), 0.0, 0.0, 0, 0, Vector2(0.801136, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="Basic Ball" type="RigidBody2D"]
+physics_material_override = SubResource("PhysicsMaterial_ovqem")
+gravity_scale = 0.0
+contact_monitor = true
+max_contacts_reported = 1
+script = ExtResource("1_41u45")
+resource = ExtResource("2_cotps")
+
+[node name="Visuals" type="Node2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Visuals"]
+scale = Vector2(0.057, 0.057)
+texture = ExtResource("3_cotps")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_41u45")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_yk4cr")
+}
+autoplay = "ball_pop"
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 100
+lifetime = 0.1
+one_shot = true
+emission_shape = 1
+emission_sphere_radius = 20.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 100.0
+initial_velocity_max = 100.0
+angular_velocity_min = 50.0
+angular_velocity_max = 150.0
+scale_amount_max = 3.0
+scale_amount_curve = SubResource("Curve_ij5cq")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://be3sbr1u7g1yq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_48ac2"]
+
+[node name="Left Gravity" type="Area2D"]
+gravity_space_override = 3
+gravity_point_center = Vector2(-1, 0)
+gravity_direction = Vector2(-1, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_48ac2")

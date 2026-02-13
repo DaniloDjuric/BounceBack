@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cilfnn4aemyjn"]
+
+[ext_resource type="Script" uid="uid://bt81kosujdag0" path="res://Scenes/Components/growing.gd" id="1_idd7o"]
+
+[node name="Growing" type="Node2D"]
+script = ExtResource("1_idd7o")

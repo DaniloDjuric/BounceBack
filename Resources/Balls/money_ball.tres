@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="BallResource" load_steps=6 format=3 uid="uid://dhkeqpo142577"]
+
+[ext_resource type="AudioStream" uid="uid://bq067hjbpvm3k" path="res://Cash Bounce SFX.wav" id="1_yo35k"]
+[ext_resource type="PackedScene" uid="uid://dho352ricpvg0" path="res://Scenes/HitEffects/gold_add.tscn" id="2_0y2dt"]
+[ext_resource type="Script" uid="uid://m5q75p6fgyeo" path="res://Resources/Definition Scripts/ball_resource.gd" id="3_0y2dt"]
+[ext_resource type="PackedScene" uid="uid://dpn6l6j0ymiro" path="res://Scenes/HitEffects/value_add.tscn" id="3_83c56"]
+[ext_resource type="Texture2D" uid="uid://cicm2a3j7c03" path="res://Sprites/Ball Sprites/Gold Ball.svg" id="5_0y2dt"]
+
+[resource]
+script = ExtResource("3_0y2dt")
+name = "Money Ball"
+description = "X% chance to get you gold on wall hit"
+rarity = 2
+texture = ExtResource("5_0y2dt")
+hit_audio = ExtResource("1_yo35k")
+on_hit_effects = Array[PackedScene]([ExtResource("2_0y2dt"), ExtResource("3_83c56")])
+extra_components = Array[PackedScene]([])
+modulate = Color(1, 1, 1, 1)
+min_speed = 600
+max_speed = 1500
+value = 1
+price = 4
+gravity_modifier = 0.0
+scale = 1.0
+metadata/_custom_type_script = "uid://m5q75p6fgyeo"

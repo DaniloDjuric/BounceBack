@@ -1,0 +1,55 @@
+[gd_scene load_steps=6 format=3 uid="uid://b1g3fuxwri3f4"]
+
+[ext_resource type="PackedScene" uid="uid://bjhws3pv5woq3" path="res://Scenes/Platforms/platform.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://7skp6uaf4hnf" path="res://Scenes/ball.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://ohp0mlc3w8ws" path="res://Scenes/Platforms/combo_platform.tscn" id="3_8gbba"]
+[ext_resource type="Script" uid="uid://cqshefocjvwfb" path="res://Scenes/main_score_label.gd" id="4_jjvhh"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0xm2m"]
+friction = 0.0
+bounce = 1.0
+
+[node name="Main" type="Node2D"]
+
+[node name="Platform" parent="." instance=ExtResource("1_ig7tw")]
+position = Vector2(3, 325)
+scale = Vector2(0.1, 5.28)
+
+[node name="Platform2" parent="." instance=ExtResource("1_ig7tw")]
+position = Vector2(1148, 324)
+scale = Vector2(0.1, 5.28)
+
+[node name="Platform3" parent="." instance=ExtResource("1_ig7tw")]
+position = Vector2(571, 5)
+rotation = 1.5708
+scale = Vector2(0.1, 9.28)
+
+[node name="Platform4" parent="." instance=ExtResource("1_ig7tw")]
+position = Vector2(574, 643)
+rotation = 1.5708
+scale = Vector2(0.1, 9.28)
+
+[node name="Ball" parent="." instance=ExtResource("2_0xm2m")]
+position = Vector2(355, 292)
+physics_material_override = SubResource("PhysicsMaterial_0xm2m")
+linear_damp_mode = 1
+angular_damp_mode = 1
+
+[node name="Combo Platform" parent="." instance=ExtResource("3_8gbba")]
+position = Vector2(986, 324)
+scale = Vector2(0.08, 5.24)
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Main Score Label" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 34.0
+offset_right = 71.0
+offset_bottom = 57.0
+text = "100"
+script = ExtResource("4_jjvhh")

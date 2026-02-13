@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dpn6l6j0ymiro"]
+
+[ext_resource type="Script" uid="uid://bfbwxlu25xi3a" path="res://Scripts/Hit Effects/value_add.gd" id="1_lkqjc"]
+
+[node name="Value Add" type="Node"]
+script = ExtResource("1_lkqjc")

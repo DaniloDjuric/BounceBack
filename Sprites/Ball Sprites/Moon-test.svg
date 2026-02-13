@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="207.41637mm"
+   height="207.41637mm"
+   viewBox="0 0 207.41637 207.41637"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="Moon-test.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.73859329"
+     inkscape:cx="201.73484"
+     inkscape:cy="512.46066"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer2" />
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="powermask"
+       id="path-effect19"
+       is_visible="true"
+       lpeversion="1"
+       uri="#mask-powermask-path-effect19"
+       invert="false"
+       hide_mask="false"
+       background="true"
+       background_color="#ffffffff" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect7"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,143.24972,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <filter
+       id="mask-powermask-path-effect15_inverse"
+       inkscape:label="filtermask-powermask-path-effect15"
+       style="color-interpolation-filters:sRGB"
+       height="100"
+       width="100"
+       x="-50"
+       y="-50">
+      <feColorMatrix
+         id="mask-powermask-path-effect15_primitive1"
+         values="1"
+         type="saturate"
+         result="fbSourceGraphic" />
+      <feColorMatrix
+         id="mask-powermask-path-effect15_primitive2"
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0 "
+         in="fbSourceGraphic" />
+    </filter>
+    <mask
+       maskUnits="userSpaceOnUse"
+       id="mask-powermask-path-effect19">
+      <path
+         id="mask-powermask-path-effect19_box"
+         style="fill:#ffffff;fill-opacity:1"
+         d="M 29.814986,29.886965 H 207.98751 V 233.55843 H 29.814986 Z" />
+      <ellipse
+         style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.903227;stroke-dasharray:none;stroke-opacity:1"
+         id="ellipse19"
+         cx="127.22197"
+         cy="28.365765"
+         rx="19.744381"
+         ry="20.038197"
+         d="M 146.96635,28.365765 A 19.744381,20.038197 0 0 1 127.22197,48.403961 19.744381,20.038197 0 0 1 107.47759,28.365765 19.744381,20.038197 0 0 1 127.22197,8.3275681 19.744381,20.038197 0 0 1 146.96635,28.365765 Z" />
+    </mask>
+    <filter
+       id="mask-powermask-path-effect19_inverse"
+       inkscape:label="filtermask-powermask-path-effect19"
+       style="color-interpolation-filters:sRGB"
+       height="100"
+       width="100"
+       x="-50"
+       y="-50">
+      <feColorMatrix
+         id="mask-powermask-path-effect19_primitive1"
+         values="1"
+         type="saturate"
+         result="fbSourceGraphic" />
+      <feColorMatrix
+         id="mask-powermask-path-effect19_primitive2"
+         values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0 "
+         in="fbSourceGraphic" />
+    </filter>
+  </defs>
+  <g
+     id="layer2"
+     inkscape:label="Base"
+     transform="translate(-1.9163437,-28.414497)"
+     inkscape:groupmode="layer"
+     style="display:inline">
+    <circle
+       style="fill:#a1a1a1;fill-opacity:1;stroke:#000000;stroke-width:5;stroke-dasharray:none;stroke-opacity:1"
+       id="path1"
+       r="101.20818"
+       cy="132.12268"
+       cx="105.62453" />
+  </g>
+  <g
+     inkscape:label="Moon"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-1.9163437,-28.414497)"
+     style="display:inline">
+    <path
+       d="M 73.602218,36.156474 C 68.542706,37.851473 63.705814,39.907376 59.110592,42.285936 -5.4266421,75.691439 51.006208,244.14085 122.6427,231.9263 c 5.10071,-0.86971 10.19995,-2.14255 15.25946,-3.83756 53.0004,-17.75609 81.57162,-75.1155 63.81567,-128.115947 C 183.96201,46.972311 126.60275,18.400801 73.602218,36.156474 Z"
+       style="display:inline;fill:#b3b3b3;stroke:none;stroke-width:2"
+       id="path7"
+       inkscape:path-effect="#path-effect7;#path-effect19"
+       inkscape:original-d="M 73.602218,36.156474 C 20.601545,53.91236 -7.9699466,111.27194 9.7860565,164.27257 27.541939,217.27325 84.901521,245.84475 137.90216,228.08874 190.90256,210.33265 219.47378,152.97324 201.71783,99.972793 183.96201,46.972311 126.60275,18.400801 73.602218,36.156474 Z"
+       mask="url(#mask-powermask-path-effect19)"
+       transform="matrix(0.97153265,0,0,0.97153265,3.384803,3.7497958)"
+       sodipodi:nodetypes="ccccc" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#b2b2b2;fill-opacity:1;stroke:none;stroke-width:0.984816;stroke-dasharray:none;stroke-opacity:1"
+       id="ellipse15"
+       cx="72.312096"
+       cy="186.05737"
+       rx="21.52788"
+       ry="21.848234" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.903226;stroke-dasharray:none;stroke-opacity:1"
+       id="path6"
+       cx="71.531387"
+       cy="186.8497"
+       rx="19.744383"
+       ry="20.038197" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#b4b4b4;fill-opacity:1;stroke:none;stroke-width:0.93635;stroke-dasharray:none;stroke-opacity:1"
+       id="ellipse16"
+       cx="41.90266"
+       cy="93.259628"
+       rx="20.468439"
+       ry="20.773027" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.903226;stroke-dasharray:none;stroke-opacity:1"
+       id="path4"
+       cx="41.90266"
+       cy="93.259628"
+       rx="19.744383"
+       ry="20.038197" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.903226;stroke-dasharray:none;stroke-opacity:1"
+       id="path5"
+       cx="173.54404"
+       cy="140.78786"
+       rx="19.744383"
+       ry="20.038197" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.504399;stroke-dasharray:none;stroke-opacity:1"
+       id="path8"
+       cx="153.11508"
+       cy="196.9989"
+       rx="11.026084"
+       ry="11.190162" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.504399;stroke-dasharray:none;stroke-opacity:1"
+       id="path9"
+       cx="179.91942"
+       cy="100.19099"
+       rx="11.026084"
+       ry="11.190162" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.248447;stroke-dasharray:none;stroke-opacity:1"
+       id="path10"
+       cx="14.018762"
+       cy="118.19415"
+       rx="5.4310031"
+       ry="5.5118208" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.248447;stroke-dasharray:none;stroke-opacity:1"
+       id="path11"
+       cx="104.84124"
+       cy="67.968544"
+       rx="5.4310031"
+       ry="5.5118208" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.165113;stroke-dasharray:none;stroke-opacity:1"
+       id="path12"
+       cx="94.692024"
+       cy="119.46823"
+       rx="3.6093488"
+       ry="3.6630588" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.111542;stroke-dasharray:none;stroke-opacity:1"
+       id="path13"
+       cx="104.97137"
+       cy="132.07227"
+       rx="2.4382854"
+       ry="2.4745688" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.111542;stroke-dasharray:none;stroke-opacity:1"
+       id="path14"
+       cx="89.617424"
+       cy="142.74196"
+       rx="2.4382854"
+       ry="2.4745688" />
+    <ellipse
+       style="mix-blend-mode:normal;fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.111542;stroke-dasharray:none;stroke-opacity:1"
+       id="ellipse17"
+       cx="159.91496"
+       cy="73.967247"
+       rx="2.4382854"
+       ry="2.4745688" />
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="BallResource" load_steps=6 format=3 uid="uid://c7ndi5dtolv3h"]
+
+[ext_resource type="PackedScene" uid="uid://bmbcqvwuulvfn" path="res://Scenes/Components/right_gravity.tscn" id="1_qm2cb"]
+[ext_resource type="AudioStream" uid="uid://c87346e2lf0sw" path="res://Ball Bounce SFX.wav" id="2_fuq3o"]
+[ext_resource type="PackedScene" uid="uid://dpn6l6j0ymiro" path="res://Scenes/HitEffects/value_add.tscn" id="2_i15pa"]
+[ext_resource type="Texture2D" uid="uid://ct350e0p15uni" path="res://Sprites/ball.png" id="4_3t5m5"]
+[ext_resource type="Script" uid="uid://m5q75p6fgyeo" path="res://Resources/Definition Scripts/ball_resource.gd" id="4_j35ra"]
+
+[resource]
+script = ExtResource("4_j35ra")
+name = "Right Ball"
+description = "Gravity pulls this ball to the right"
+rarity = 1
+texture = ExtResource("4_3t5m5")
+hit_audio = ExtResource("2_fuq3o")
+on_hit_effects = Array[PackedScene]([ExtResource("2_i15pa")])
+extra_components = Array[PackedScene]([ExtResource("1_qm2cb")])
+modulate = Color(0.94769, 0.600594, 0.445688, 1)
+min_speed = 100
+max_speed = 1500
+value = 1
+price = 3
+gravity_modifier = 2.0
+scale = 1.0
+metadata/_custom_type_script = "uid://m5q75p6fgyeo"

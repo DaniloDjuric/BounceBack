@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://buvgqfm5ruxdr"]
+
+[ext_resource type="Script" uid="uid://brja5hrn4bfnb" path="res://Scripts/platform_add_score.gd" id="1_wrkfy"]
+[ext_resource type="Texture2D" uid="uid://n0brmsbtqo07" path="res://Sprites/icon.svg" id="2_jltgb"]
+
+[node name="Platform Add Score" type="Node"]
+script = ExtResource("1_wrkfy")
+icon = ExtResource("2_jltgb")

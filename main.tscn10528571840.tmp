@@ -1,0 +1,325 @@
+[gd_scene load_steps=17 format=3 uid="uid://b1g3fuxwri3f4"]
+
+[ext_resource type="PackedScene" uid="uid://bjhws3pv5woq3" path="res://Scenes/Platforms/platform.tscn" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://ct350e0p15uni" path="res://Sprites/ball.png" id="3_272bh"]
+[ext_resource type="Script" uid="uid://foclfaj0ymbt" path="res://Scripts/gold_label.gd" id="3_vivmo"]
+[ext_resource type="Script" uid="uid://cgrexigpvsoy6" path="res://Scripts/timer_label.gd" id="4_5vw27"]
+[ext_resource type="Script" uid="uid://cqshefocjvwfb" path="res://Scripts/main_score_label.gd" id="5_kek77"]
+[ext_resource type="Script" uid="uid://ccs1p7xidmg5l" path="res://Scripts/shop.gd" id="5_w48qg"]
+[ext_resource type="Script" uid="uid://dw7o5drgq7ho6" path="res://Scripts/camera.gd" id="6_4c57u"]
+[ext_resource type="StyleBox" uid="uid://bmsmun6blswyj" path="res://panel style resource.tres" id="7_272bh"]
+[ext_resource type="Script" uid="uid://bpedphay22paq" path="res://Scripts/round_manager.gd" id="8_5vw27"]
+[ext_resource type="PackedScene" uid="uid://bkmboj5fyatvd" path="res://Scenes/UI/upgradeable_ball_slot.tscn" id="9_efxa6"]
+[ext_resource type="Resource" uid="uid://bpum3urmb7gbc" path="res://Resources/ball_database.tres" id="14_yaehf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dg77c"]
+content_margin_left = 15.0
+content_margin_top = 15.0
+content_margin_right = 15.0
+content_margin_bottom = 15.0
+bg_color = Color(0.506833, 0.715093, 0.764324, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.151706, 0.452569, 0.547144, 1)
+border_blend = true
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_efxa6"]
+content_margin_left = 25.0
+content_margin_top = 0.0
+content_margin_right = 25.0
+content_margin_bottom = 0.0
+bg_color = Color(0.506833, 0.715093, 0.764324, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.151706, 0.452569, 0.547144, 1)
+border_blend = true
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+shadow_color = Color(0.0666667, 0.0509804, 0.0117647, 0.34902)
+shadow_size = 10
+
+[sub_resource type="Animation" id="Animation_5vw27"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Owned Balls Panel:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_272bh"]
+resource_name = "shop_fade_in"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Shop Panel:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Owned Balls Panel:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.2, 0.5),
+"transitions": PackedFloat32Array(3.39411, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5vw27"]
+_data = {
+&"RESET": SubResource("Animation_5vw27"),
+&"shop_fade_in": SubResource("Animation_272bh")
+}
+
+[node name="Main" type="Node2D"]
+
+[node name="Platforms" type="Node" parent="."]
+
+[node name="Platform" parent="Platforms" instance=ExtResource("1_ig7tw")]
+position = Vector2(-576, 0)
+rotation = 3.14159
+scale = Vector2(0.04, 0.366226)
+
+[node name="Platform2" parent="Platforms" instance=ExtResource("1_ig7tw")]
+position = Vector2(576, 0)
+scale = Vector2(0.04, 0.366228)
+
+[node name="Platform3" parent="Platforms" instance=ExtResource("1_ig7tw")]
+position = Vector2(0, 324)
+rotation = -1.5708
+scale = Vector2(0.04, 0.685)
+
+[node name="Platform4" parent="Platforms" instance=ExtResource("1_ig7tw")]
+position = Vector2(0, -324)
+rotation = 1.5708
+scale = Vector2(0.04, 0.685)
+
+[node name="Balls" type="Node" parent="."]
+
+[node name="InGame UI" type="Control" parent="."]
+z_index = 5
+layout_mode = 3
+anchors_preset = 0
+offset_left = -580.0
+offset_top = -314.0
+offset_right = -540.0
+offset_bottom = -274.0
+
+[node name="Score" type="PanelContainer" parent="InGame UI"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 0
+offset_left = -3.0
+offset_top = -16.0
+offset_right = 67.0
+offset_bottom = 54.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dg77c")
+
+[node name="Main Score Label" type="Label" parent="InGame UI/Score"]
+z_index = 10
+layout_mode = 2
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("5_kek77")
+
+[node name="Gold" type="PanelContainer" parent="InGame UI"]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 0
+offset_left = -3.0
+offset_top = 54.0
+offset_right = 57.0
+offset_bottom = 114.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dg77c")
+
+[node name="Gold Label" type="Label" parent="InGame UI/Gold"]
+z_index = 10
+layout_mode = 2
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_vivmo")
+
+[node name="Timer" type="PanelContainer" parent="InGame UI"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 1048.0
+offset_top = -15.0
+offset_right = 1118.0
+offset_bottom = 55.0
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dg77c")
+
+[node name="Timer Label" type="Label" parent="InGame UI/Timer"]
+z_index = 10
+layout_mode = 2
+text = "15.0"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_5vw27")
+
+[node name="Camera" type="Camera2D" parent="."]
+script = ExtResource("6_4c57u")
+
+[node name="Shop UI" type="Control" parent="."]
+z_index = 10
+layout_mode = 3
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -324.0
+offset_right = 576.0
+offset_bottom = 324.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("5_w48qg")
+ball_database = ExtResource("14_yaehf")
+
+[node name="Owned Balls Panel" type="PanelContainer" parent="Shop UI"]
+custom_minimum_size = Vector2(640, 80)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -320.0
+offset_top = 40.0
+offset_right = 320.0
+offset_bottom = 120.0
+grow_horizontal = 2
+pivot_offset = Vector2(250, 0)
+theme_override_styles/panel = SubResource("StyleBoxFlat_efxa6")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Shop UI/Owned Balls Panel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Shop Panel" type="PanelContainer" parent="Shop UI"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -167.0
+offset_right = 193.0
+offset_bottom = 167.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(192, 167)
+theme_override_styles/panel = ExtResource("7_272bh")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Shop UI/Shop Panel"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Shop UI/Shop Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 32
+text = "SHOP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="Shop UI/Shop Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="Buy Options" type="HBoxContainer" parent="Shop UI/Shop Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 35
+
+[node name="Left Buy" type="Button" parent="Shop UI/Shop Panel/VBoxContainer/Buy Options"]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+theme_override_constants/icon_max_width = 100
+text = "Left"
+icon = ExtResource("3_272bh")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="Right Buy" type="Button" parent="Shop UI/Shop Panel/VBoxContainer/Buy Options"]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+theme_override_constants/icon_max_width = 100
+text = "Right
+"
+icon = ExtResource("3_272bh")
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="HSeparator2" type="HSeparator" parent="Shop UI/Shop Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Shop UI/Shop Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 35
+
+[node name="Refresh" type="Button" parent="Shop UI/Shop Panel/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Refresh
+"
+
+[node name="Go Next" type="Button" parent="Shop UI/Shop Panel/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Go Next"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Shop UI/Shop Panel"]
+root_node = NodePath("../..")
+libraries = {
+&"": SubResource("AnimationLibrary_5vw27")
+}
+autoplay = "shop_fade_in"
+
+[node name="Round Manager" type="Node2D" parent="."]
+script = ExtResource("8_5vw27")
+upgradeable_ball_slot = ExtResource("9_efxa6")
+
+[node name="Round Timer" type="Timer" parent="Round Manager"]
+unique_name_in_owner = true
+wait_time = 5.0
+one_shot = true
+
+[node name="Floating UI" type="Node2D" parent="."]
+
+[connection signal="pressed" from="Shop UI/Shop Panel/VBoxContainer/Buy Options/Left Buy" to="Shop UI" method="_on_left_buy_pressed"]
+[connection signal="pressed" from="Shop UI/Shop Panel/VBoxContainer/Buy Options/Right Buy" to="Shop UI" method="_on_right_buy_pressed"]
+[connection signal="pressed" from="Shop UI/Shop Panel/VBoxContainer/HBoxContainer/Refresh" to="Shop UI" method="_on_refresh_pressed"]
+[connection signal="pressed" from="Shop UI/Shop Panel/VBoxContainer/HBoxContainer/Go Next" to="Round Manager" method="_on_go_next_pressed"]
+[connection signal="timeout" from="Round Manager/Round Timer" to="Shop UI" method="_on_timer_timeout"]
+[connection signal="timeout" from="Round Manager/Round Timer" to="Round Manager" method="_on_timer_timeout"]

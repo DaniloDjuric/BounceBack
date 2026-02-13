@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="BallResource" load_steps=6 format=3 uid="uid://dycb7e1vrsney"]
+
+[ext_resource type="PackedScene" uid="uid://be3sbr1u7g1yq" path="res://Scenes/Components/left_gravity.tscn" id="1_4jprh"]
+[ext_resource type="Texture2D" uid="uid://ct350e0p15uni" path="res://Sprites/ball.png" id="2_4jprh"]
+[ext_resource type="PackedScene" uid="uid://dpn6l6j0ymiro" path="res://Scenes/HitEffects/value_add.tscn" id="2_lgct8"]
+[ext_resource type="AudioStream" uid="uid://c87346e2lf0sw" path="res://Ball Bounce SFX.wav" id="2_psu1n"]
+[ext_resource type="Script" uid="uid://m5q75p6fgyeo" path="res://Resources/Definition Scripts/ball_resource.gd" id="4_ohaqn"]
+
+[resource]
+script = ExtResource("4_ohaqn")
+name = "Left Ball"
+description = "Gravity pulls this ball to the left"
+rarity = 1
+texture = ExtResource("2_4jprh")
+hit_audio = ExtResource("2_psu1n")
+on_hit_effects = Array[PackedScene]([ExtResource("2_lgct8")])
+extra_components = Array[PackedScene]([ExtResource("1_4jprh")])
+modulate = Color(0.509142, 0.264076, 0.640695, 1)
+min_speed = 100
+max_speed = 1500
+value = 1
+price = 3
+gravity_modifier = 2.0
+scale = 1.0
+metadata/_custom_type_script = "uid://m5q75p6fgyeo"

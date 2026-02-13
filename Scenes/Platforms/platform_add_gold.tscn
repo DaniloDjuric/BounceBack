@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://bjpyt4gbh2uir"]
+
+[ext_resource type="Script" uid="uid://e8nmn3abetyv" path="res://Scripts/platform_add_gold.gd" id="1_3slgp"]
+[ext_resource type="Texture2D" uid="uid://n0brmsbtqo07" path="res://Sprites/icon.svg" id="2_a4ijk"]
+
+[node name="Platform Add Gold" type="Node"]
+script = ExtResource("1_3slgp")
+icon = ExtResource("2_a4ijk")

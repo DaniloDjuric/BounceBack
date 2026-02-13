@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dho352ricpvg0"]
+
+[ext_resource type="Script" uid="uid://d3y3yvioltf70" path="res://Scripts/Hit Effects/gold_add.gd" id="1_kr520"]
+
+[node name="Gold Add" type="Node"]
+script = ExtResource("1_kr520")

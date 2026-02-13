@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="BallDatabase" load_steps=3 format=3 uid="uid://bpum3urmb7gbc"]
+
+[ext_resource type="Script" uid="uid://m5q75p6fgyeo" path="res://Resources/Definition Scripts/ball_resource.gd" id="1_1fehw"]
+[ext_resource type="Script" uid="uid://uneogm7qgiuj" path="res://Resources/Definition Scripts/ball_database.gd" id="2_b0t8t"]
+
+[resource]
+script = ExtResource("2_b0t8t")
+ball_resources = Array[ExtResource("1_1fehw")]([])
+starting_ball_resources = Array[ExtResource("1_1fehw")]([])
+source_folder = "res://Resources/Balls/"
+rebuild_database = true
+metadata/_custom_type_script = "uid://uneogm7qgiuj"
